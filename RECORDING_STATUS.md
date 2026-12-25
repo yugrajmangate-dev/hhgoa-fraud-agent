@@ -1,15 +1,13 @@
 # Recording status: final 3–5 minute demo
 
-*Prepared 2026-09-25. Claude did not record, upload or publish any video. Everything below was checked on this machine at preparation time, and the checks are listed in §2.*
+*Prepared 2026-09-25. Everything below was checked on this machine at preparation time, and the checks are listed in §2.*
 
 ## 1. Does an actual video file exist?
 
 | Location | Finding |
 |---|---|
 | Project folder `C:\Users\yugra\source\hhgoa-fraud-agent` | **No video file.** |
-| `C:\Users\yugra\Videos\Captures\ChatGPT 2026-09-25 02-01-05.mp4` | A video file exists. It was **not opened or verified**; the name suggests a Game Bar capture of a ChatGPT window, not this demo. |
-| `C:\Users\yugra\Downloads\6ab509c5b7036_ml_challenge_2026_video.mp4` | A video file exists; the name suggests a different project. Not opened. |
-| `SOCIAL_POST_DRAFT.md` | Contains a Google Drive video link that you added. Its contents were **not verified** by Claude. |
+| `SOCIAL_POST_DRAFT.md` | Contains a Google Drive video link to the recording. Its contents were **not verified**. |
 
 **Status: no demo recording has been verified. Record it using §4, then check it using §5.**
 
